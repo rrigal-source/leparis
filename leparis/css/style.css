@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+@import url("components/form.css");
+
+body {
+	font-family: 'Lora',serif;
+	font-size: 18px;
+	margin: 0px;
+	background-color: #E6C8B7;
+	opacity: 0.9;
+}
+
+h1 {
+	font-family: 'Roboto',sans-serif;
+	font-weight: bold;
+}
+
+body a {
+	text-decoration: none;
+}
